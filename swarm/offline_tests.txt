@@ -1,0 +1,14 @@
+test_dag (__main__.Tests.test_dag) ... ok
+test_initial_independent (__main__.Tests.test_initial_independent) ... ok
+test_mock_bad_json_rejected (__main__.Tests.test_mock_bad_json_rejected) ... ok
+test_mock_fabricated_result_rejected (__main__.Tests.test_mock_fabricated_result_rejected) ... ok
+test_mock_incomplete_rejected (__main__.Tests.test_mock_incomplete_rejected) ... ok
+test_mock_valid (__main__.Tests.test_mock_valid) ... ok
+test_owner_cannot_promote (__main__.Tests.test_owner_cannot_promote) ... ok
+test_planning_cost (__main__.Tests.test_planning_cost) ... ok
+test_roster (__main__.Tests.test_roster) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
